@@ -20,7 +20,7 @@ sudo apt-get install docker-ce=18.06.1~ce~3-0~ubuntu -y
 </pre>
 
 <pre>
-sudo usermod -aG docker suporte
+sudo usermod -aG docker gean
 </pre>
 
 <pre>
