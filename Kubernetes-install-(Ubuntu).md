@@ -3,6 +3,11 @@
 - kube-node-01
 - kube-node-02
 
+### Run on both servers (kube-master, kube-node-01, kube-node-02)
+<pre>
+sudo su
+</pre>
+
 <pre>
 pvcreate /dev/sdb
 vgcreate dockervg /dev/sdb
@@ -16,9 +21,13 @@ mount -a
 <pre>
 swapoff -a
 sed -i '/ swap / s/\(.*\)$/#\1g' /etc/fstab
+swapon -s
 </pre>
 
-### Run on both servers (kube-master, kube-node-01, kube-node-02)
+<pre>
+exit
+</pre>
+
 <pre>
 sudo apt-get install apt-transport-https ca-certificates \
 curl gnupg-agent software-properties-common
@@ -42,20 +51,6 @@ sudo apt-get install docker-ce=18.06.1~ce~3-0~ubuntu -y
 
 <pre>
 sudo usermod -aG docker gean
-</pre>
-
-<pre>
-sudo vim /etc/fstab
-....
-#/dev/mapper/centos-swap swap swap defaults 0 0
-</pre>
-
-<pre>
-sudo swapoff -a
-</pre>
-
-<pre>
-sudo swapon -s
 </pre>
 
 <pre>
