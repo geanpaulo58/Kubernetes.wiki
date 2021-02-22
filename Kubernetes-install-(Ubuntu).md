@@ -1,5 +1,7 @@
-
-***
+- kube-lb
+- kube-master
+- kube-node-01
+- kube-node-02
 
 Run on both servers
 <pre>
@@ -139,6 +141,3 @@ Kube master
 kubectl get deployments -n kube-system
 kubectl get services -n kube-system
 </pre>
-
-
-***
