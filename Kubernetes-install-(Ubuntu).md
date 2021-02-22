@@ -1,3 +1,6 @@
+
+***
+
 Run on both servers
 <pre>
 sudo apt-get install apt-transport-https ca-certificates \
@@ -137,3 +140,5 @@ kubectl get deployments -n kube-system
 kubectl get services -n kube-system
 </pre>
 
+
+***
