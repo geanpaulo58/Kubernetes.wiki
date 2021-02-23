@@ -6,8 +6,8 @@ sudo kubeadm token list
 
 ### Kube-node
 <pre>
-sudo kubeadm join 192.168.120.41:6443 --token <TOKEN_GERADO> \
---discovery-token-ca-cert-hash <DISCOVERY_TOKEN_GERADO> \
+sudo kubeadm join 192.168.120.41:6443 --token < TOKEN_GERADO > \
+--discovery-token-ca-cert-hash < DISCOVERY_TOKEN_GERADO > \
 --ignore-preflight-errors=all
 </pre>
 
@@ -15,5 +15,5 @@ sudo kubeadm join 192.168.120.41:6443 --token <TOKEN_GERADO> \
 <pre>
 kubectl get nodes
 kubectl get pods -n kube-system
-kubectl describe node <NEW-NODE>
+kubectl describe node < NEW-NODE >
 </pre>
