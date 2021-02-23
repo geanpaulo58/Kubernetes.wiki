@@ -32,6 +32,9 @@ exit
 cat << EOF | sudo tee /etc/modules-load.d/k8s.conf
 br_netfilter
 EOF
+
+sudo lsmod | grep br_netfilter
+sudo modprobe br_netfilter
 </pre>
 
 <pre>
