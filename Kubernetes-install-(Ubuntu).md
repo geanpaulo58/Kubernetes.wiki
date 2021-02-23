@@ -145,3 +145,26 @@ kubectl get pods -n kube-system
 kubectl get deployments -n kube-system
 kubectl get services -n kube-system
 </pre>
+
+<pre>
+kubectl apply -f https://docs.projectcalico.org/manifests/calico.yaml
+kubectl get pods -n kube-system
+</pre>
+
+<pre>
+sudo kubeadm token create --print-join-command --ttl 30m
+sudo kubeadm token list
+</pre>
+
+### Nodes
+<pre>
+kubeadm join 192.168.120.41:6443 --token 0q9d9r.66vciohrh91ehjc5     --discovery-token-ca-cert-hash sha256:7ed2fc6130128e75295be63638c792761fdb0096893841acfd41057c7d575573
+</pre>
+
+### kube-master
+<pre>
+kubectl get nodes
+kubectl get pods -n kube-system
+kubectl describe node kube-node-01
+kubectl describe node kube-node-02
+</pre>
