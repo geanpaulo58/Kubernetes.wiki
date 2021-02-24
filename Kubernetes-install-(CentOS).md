@@ -1,0 +1,5 @@
+- k8s-master-01
+- k8s-master-02
+- k8s-master-03
+- k8s-node-01
+- k8s-node-02
