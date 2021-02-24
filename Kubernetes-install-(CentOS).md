@@ -71,9 +71,10 @@ sudo sed -i s/^SELINUX=.*$/SELINUX=disabled/ /etc/selinux/config
 
 <pre>
 sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
-sudo yum install docker-ce
+sudo yum install docker-ce-19.03.9-3.el7.x86_64
 </pre>
 
+[Outras versões](https://download.docker.com/linux/centos/7/x86_64/stable/Packages/)
 <pre>
 sudo systemctl start docker
 sudo systemctl enable docker
