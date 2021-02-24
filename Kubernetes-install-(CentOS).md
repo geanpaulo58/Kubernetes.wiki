@@ -75,6 +75,11 @@ sudo yum install docker-ce
 </pre>
 
 <pre>
+sudo systemctl start docker
+sudo systemctl enable docker
+</pre>
+
+<pre>
 sudo echo exclude=docker* containerd* >> /etc/yum.conf
 </pre>
 
