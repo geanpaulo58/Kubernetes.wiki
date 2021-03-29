@@ -1,9 +1,10 @@
-- k8s-master-01
-- k8s-master-02
-- k8s-master-03
-- k8s-node-01
-- k8s-node-02
-|teste|teste2|
+|Role|FQDN|IP|OS|RAM|CPU|
+|------|-------------------------|----------|------|-|-|
+|Master|k8s-ctl-00.example.com|192.0.2.10|CentOS|4|2|
+|Master|k8s-ctl-01.example.com|192.0.2.12|CentOS|4|2|
+|Master|k8s-ctl-02.example.com|192.0.2.12|CentOS|4|2|
+|Master|k8s-worker-01.example.com|192.0.2.20|CentOS|4|2|
+|Master|k8s-worker-01.example.com|192.0.2.21|CentOS|4|2|
 
 <pre>
 sudo yum install vim wget curl telnet rsync screen yum-utils lvm2
