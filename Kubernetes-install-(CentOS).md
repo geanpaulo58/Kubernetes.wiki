@@ -3,8 +3,8 @@
 |Master|k8s-ctpl-00.example.com|192.0.2.10|CentOS|4|2|
 |Master|k8s-ctpl-01.example.com|192.0.2.12|CentOS|4|2|
 |Master|k8s-ctpl-02.example.com|192.0.2.12|CentOS|4|2|
-|Master|k8s-worker-01.example.com|192.0.2.20|CentOS|4|2|
-|Master|k8s-worker-01.example.com|192.0.2.21|CentOS|4|2|
+|Worker|k8s-worker-01.example.com|192.0.2.20|CentOS|4|2|
+|Worker|k8s-worker-01.example.com|192.0.2.21|CentOS|4|2|
 
 <pre>
 sudo yum install vim wget curl telnet rsync screen yum-utils lvm2
