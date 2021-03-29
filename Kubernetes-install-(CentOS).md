@@ -3,7 +3,7 @@
 - k8s-master-03
 - k8s-node-01
 - k8s-node-02
-^teste|teste2^
+|teste|teste2|
 
 <pre>
 sudo yum install vim wget curl telnet rsync screen yum-utils lvm2
